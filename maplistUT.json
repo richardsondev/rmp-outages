@@ -1,6 +1,6 @@
 {
-  "count": 14,
-  "totalState": 166,
+  "count": 16,
+  "totalState": 178,
   "outages": [
     {
       "icon": "standard",
@@ -25,6 +25,18 @@
       "crewStatus": "Crews Arrived",
       "reported": "08:55 AM on 11/30",
       "zip": "84062"
+    },
+    {
+      "icon": "planned",
+      "longitude": -111.972,
+      "latitude": 40.382,
+      "etr": "Before 03:00 PM on 11/30",
+      "outCount": 1,
+      "custOut": 10,
+      "cause": "Planned Maintenance",
+      "crewStatus": "Crews Arrived",
+      "reported": "09:09 AM on 11/30",
+      "zip": "84005"
     },
     {
       "icon": "standard",
@@ -87,16 +99,28 @@
       "zip": "84115"
     },
     {
-      "icon": "standard",
+      "icon": "planned",
       "longitude": -111.882,
       "latitude": 40.73,
       "etr": "Before 01:00 PM on 11/30",
       "outCount": 1,
       "custOut": 36,
-      "cause": "Investigating",
-      "crewStatus": "Crews Notified",
+      "cause": "Planned Maintenance",
+      "crewStatus": "Crews Arrived",
       "reported": "08:59 AM on 11/30",
       "zip": "84115"
+    },
+    {
+      "icon": "standard",
+      "longitude": -111.94,
+      "latitude": 40.773,
+      "etr": "Before 12:30 PM on 11/30",
+      "outCount": 1,
+      "custOut": 1,
+      "cause": "Investigating",
+      "crewStatus": "Crews Notified",
+      "reported": "09:08 AM on 11/30",
+      "zip": "84116"
     },
     {
       "icon": "standard",
@@ -152,7 +176,7 @@
       "latitude": 41.728,
       "etr": "Before 02:00 PM on 11/30",
       "outCount": 2,
-      "custOut": 77,
+      "custOut": 78,
       "cause": "Multiple outages in the area",
       "crewStatus": "Crews Arrived",
       "reported": "08:19 AM on 11/30",
@@ -160,6 +184,13 @@
     }
   ],
   "zips": [
+    {
+      "zipCode": "84005",
+      "outCountPlan": 1,
+      "outCountUnplan": 0,
+      "custOutPlan": 10,
+      "custOutUnplan": 0
+    },
     {
       "zipCode": "84015",
       "outCountPlan": 1,
@@ -204,10 +235,17 @@
     },
     {
       "zipCode": "84115",
+      "outCountPlan": 1,
+      "outCountUnplan": 1,
+      "custOutPlan": 36,
+      "custOutUnplan": 3
+    },
+    {
+      "zipCode": "84116",
       "outCountPlan": 0,
-      "outCountUnplan": 2,
+      "outCountUnplan": 1,
       "custOutPlan": 0,
-      "custOutUnplan": 39
+      "custOutUnplan": 1
     },
     {
       "zipCode": "84118",
@@ -234,7 +272,7 @@
       "zipCode": "84337",
       "outCountPlan": 1,
       "outCountUnplan": 1,
-      "custOutPlan": 73,
+      "custOutPlan": 74,
       "custOutUnplan": 1
     },
     {
@@ -257,7 +295,7 @@
       "countyName": "Box Elder",
       "outCountPlan": 1,
       "outCountUnplan": 1,
-      "custOutPlan": 76,
+      "custOutPlan": 77,
       "custOutUnplan": 1
     },
     {
@@ -276,16 +314,16 @@
     },
     {
       "countyName": "Salt Lake",
-      "outCountPlan": 0,
+      "outCountPlan": 1,
       "outCountUnplan": 7,
-      "custOutPlan": 0,
-      "custOutUnplan": 44
+      "custOutPlan": 36,
+      "custOutUnplan": 9
     },
     {
       "countyName": "Utah",
-      "outCountPlan": 1,
+      "outCountPlan": 2,
       "outCountUnplan": 0,
-      "custOutPlan": 4,
+      "custOutPlan": 14,
       "custOutUnplan": 0
     },
     {
