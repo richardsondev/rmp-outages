@@ -1,6 +1,6 @@
 {
-  "count": 6,
-  "totalState": 20,
+  "count": 7,
+  "totalState": 30,
   "outages": [
     {
       "icon": "standard",
@@ -44,7 +44,7 @@
       "latitude": 40.788,
       "etr": "Before 11:30 PM on 11/29",
       "outCount": 1,
-      "custOut": 1,
+      "custOut": 10,
       "cause": "Investigating",
       "crewStatus": "Crews Notified",
       "reported": "08:04 PM on 11/29",
@@ -61,11 +61,30 @@
       "crewStatus": "Crews Notified",
       "reported": "07:47 PM on 11/29",
       "zip": "84017"
+    },
+    {
+      "icon": "standard",
+      "longitude": -111.885,
+      "latitude": 40.948,
+      "etr": "Before 11:30 PM on 11/29",
+      "outCount": 1,
+      "custOut": 1,
+      "cause": "Investigating",
+      "crewStatus": "Crews Notified",
+      "reported": "08:35 PM on 11/29",
+      "zip": "84025"
     }
   ],
   "zips": [
     {
       "zipCode": "84017",
+      "outCountPlan": 0,
+      "outCountUnplan": 1,
+      "custOutPlan": 0,
+      "custOutUnplan": 1
+    },
+    {
+      "zipCode": "84025",
       "outCountPlan": 0,
       "outCountUnplan": 1,
       "custOutPlan": 0,
@@ -97,7 +116,7 @@
       "outCountPlan": 0,
       "outCountUnplan": 1,
       "custOutPlan": 0,
-      "custOutUnplan": 1
+      "custOutUnplan": 10
     },
     {
       "zipCode": "84129",
@@ -109,11 +128,18 @@
   ],
   "counties": [
     {
+      "countyName": "Davis",
+      "outCountPlan": 0,
+      "outCountUnplan": 1,
+      "custOutPlan": 0,
+      "custOutUnplan": 1
+    },
+    {
       "countyName": "Salt Lake",
       "outCountPlan": 0,
       "outCountUnplan": 4,
       "custOutPlan": 0,
-      "custOutUnplan": 16
+      "custOutUnplan": 25
     },
     {
       "countyName": "Summit",
