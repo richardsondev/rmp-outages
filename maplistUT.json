@@ -1,6 +1,6 @@
 {
   "count": 28,
-  "totalState": 335,
+  "totalState": 334,
   "outages": [
     {
       "icon": "planned",
@@ -139,24 +139,12 @@
       "longitude": -112.015,
       "latitude": 40.686,
       "etr": "Before 01:00 PM on 11/30",
-      "outCount": 1,
-      "custOut": 1,
+      "outCount": 2,
+      "custOut": 2,
       "cause": "Investigating",
       "crewStatus": "Crews Notified",
       "reported": "09:43 AM on 11/30",
       "zip": "84120"
-    },
-    {
-      "icon": "standard",
-      "longitude": -111.977,
-      "latitude": 40.686,
-      "etr": "Before 10:30 AM on 11/30",
-      "outCount": 1,
-      "custOut": 1,
-      "cause": "Investigating",
-      "crewStatus": "Crews Notified",
-      "reported": "07:17 AM on 11/30",
-      "zip": "84119"
     },
     {
       "icon": "standard",
@@ -202,7 +190,7 @@
       "outCount": 1,
       "custOut": 1,
       "cause": "Investigating",
-      "crewStatus": "Crews Notified",
+      "crewStatus": "Crews Arrived",
       "reported": "09:08 AM on 11/30",
       "zip": "84116"
     },
@@ -282,25 +270,37 @@
       "icon": "standard",
       "longitude": -112.024,
       "latitude": 41.294,
-      "etr": "Before 01:30 PM on 11/30",
+      "etr": "Before 01:00 PM on 11/30",
       "outCount": 1,
-      "custOut": 4,
-      "cause": "Investigating",
-      "crewStatus": "Crews Notified",
+      "custOut": 2,
+      "cause": "Damaged Equipment",
+      "crewStatus": "Crews Arrived",
       "reported": "08:03 AM on 11/30",
       "zip": "84404"
     },
     {
-      "icon": "standard",
+      "icon": "planned",
+      "longitude": -111.891,
+      "latitude": 41.368,
+      "etr": "Before 03:00 PM on 11/30",
+      "outCount": 1,
+      "custOut": 2,
+      "cause": "Planned Maintenance",
+      "crewStatus": "Crews Notified",
+      "reported": "09:59 AM on 11/30",
+      "zip": "84310"
+    },
+    {
+      "icon": "planned",
       "longitude": -112.205,
       "latitude": 41.728,
       "etr": "Before 02:00 PM on 11/30",
-      "outCount": 2,
-      "custOut": 78,
-      "cause": "Multiple outages in the area",
+      "outCount": 1,
+      "custOut": 77,
+      "cause": "Planned Maintenance",
       "crewStatus": "Crews Arrived",
       "reported": "08:19 AM on 11/30",
-      "zip": "84337, 84312"
+      "zip": "84312, 84337"
     }
   ],
   "zips": [
@@ -403,18 +403,18 @@
       "custOutUnplan": 1
     },
     {
-      "zipCode": "84119",
-      "outCountPlan": 0,
-      "outCountUnplan": 1,
-      "custOutPlan": 0,
-      "custOutUnplan": 1
-    },
-    {
       "zipCode": "84120",
       "outCountPlan": 0,
-      "outCountUnplan": 1,
+      "outCountUnplan": 2,
       "custOutPlan": 0,
-      "custOutUnplan": 1
+      "custOutUnplan": 2
+    },
+    {
+      "zipCode": "84310",
+      "outCountPlan": 1,
+      "outCountUnplan": 0,
+      "custOutPlan": 2,
+      "custOutUnplan": 0
     },
     {
       "zipCode": "84312",
@@ -426,9 +426,9 @@
     {
       "zipCode": "84337",
       "outCountPlan": 1,
-      "outCountUnplan": 1,
+      "outCountUnplan": 0,
       "custOutPlan": 74,
-      "custOutUnplan": 1
+      "custOutUnplan": 0
     },
     {
       "zipCode": "84403",
@@ -442,7 +442,7 @@
       "outCountPlan": 0,
       "outCountUnplan": 1,
       "custOutPlan": 0,
-      "custOutUnplan": 4
+      "custOutUnplan": 2
     },
     {
       "zipCode": "84518",
@@ -470,9 +470,9 @@
     {
       "countyName": "Box Elder",
       "outCountPlan": 1,
-      "outCountUnplan": 1,
+      "outCountUnplan": 0,
       "custOutPlan": 77,
-      "custOutUnplan": 1
+      "custOutUnplan": 0
     },
     {
       "countyName": "Davis",
@@ -525,10 +525,10 @@
     },
     {
       "countyName": "Weber",
-      "outCountPlan": 1,
+      "outCountPlan": 2,
       "outCountUnplan": 1,
-      "custOutPlan": 93,
-      "custOutUnplan": 4
+      "custOutPlan": 95,
+      "custOutUnplan": 2
     }
   ]
 }
