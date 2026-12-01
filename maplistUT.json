@@ -1,6 +1,6 @@
 {
-  "count": 22,
-  "totalState": 644,
+  "count": 23,
+  "totalState": 766,
   "outages": [
     {
       "icon": "planned",
@@ -56,11 +56,23 @@
       "latitude": 40.369,
       "etr": "Before 03:30 PM on 12/01",
       "outCount": 1,
-      "custOut": 89,
+      "custOut": 90,
       "cause": "Planned Maintenance",
       "crewStatus": "Crews Arrived",
       "reported": "09:15 AM on 12/01",
       "zip": "84062"
+    },
+    {
+      "icon": "standard",
+      "longitude": -111.765,
+      "latitude": 40.456,
+      "etr": "Before 01:00 PM on 12/01",
+      "outCount": 1,
+      "custOut": 121,
+      "cause": "Investigating",
+      "crewStatus": "Crews Notified",
+      "reported": "09:43 AM on 12/01",
+      "zip": "84004"
     },
     {
       "icon": "standard",
@@ -106,7 +118,7 @@
       "outCount": 1,
       "custOut": 1,
       "cause": "Investigating",
-      "crewStatus": "Crews Notified",
+      "crewStatus": "Crews Arrived",
       "reported": "08:49 AM on 12/01",
       "zip": "84047"
     },
@@ -133,18 +145,6 @@
       "crewStatus": "Crews Arrived",
       "reported": "08:40 AM on 12/01",
       "zip": "84117"
-    },
-    {
-      "icon": "standard",
-      "longitude": -112.072,
-      "latitude": 40.685,
-      "etr": "Before 11:00 AM on 12/01",
-      "outCount": 1,
-      "custOut": 1,
-      "cause": "Investigating",
-      "crewStatus": "Crews Arrived",
-      "reported": "07:44 AM on 12/01",
-      "zip": "84044"
     },
     {
       "icon": "standard",
@@ -217,9 +217,28 @@
       "crewStatus": "Crews Notified",
       "reported": "08:18 AM on 12/01",
       "zip": "84401"
+    },
+    {
+      "icon": "standard",
+      "longitude": -111.18,
+      "latitude": 41.676,
+      "etr": "Before 12:30 PM on 12/01",
+      "outCount": 1,
+      "custOut": 1,
+      "cause": "Investigating",
+      "crewStatus": "Crews Notified",
+      "reported": "09:35 AM on 12/01",
+      "zip": "84064"
     }
   ],
   "zips": [
+    {
+      "zipCode": "84004",
+      "outCountPlan": 0,
+      "outCountUnplan": 1,
+      "custOutPlan": 0,
+      "custOutUnplan": 121
+    },
     {
       "zipCode": "84015",
       "outCountPlan": 1,
@@ -233,13 +252,6 @@
       "outCountUnplan": 0,
       "custOutPlan": 51,
       "custOutUnplan": 0
-    },
-    {
-      "zipCode": "84044",
-      "outCountPlan": 0,
-      "outCountUnplan": 1,
-      "custOutPlan": 0,
-      "custOutUnplan": 1
     },
     {
       "zipCode": "84047",
@@ -259,8 +271,15 @@
       "zipCode": "84062",
       "outCountPlan": 1,
       "outCountUnplan": 0,
-      "custOutPlan": 89,
+      "custOutPlan": 90,
       "custOutUnplan": 0
+    },
+    {
+      "zipCode": "84064",
+      "outCountPlan": 0,
+      "outCountUnplan": 1,
+      "custOutPlan": 0,
+      "custOutUnplan": 1
     },
     {
       "zipCode": "84065",
@@ -356,11 +375,18 @@
       "custOutUnplan": 1
     },
     {
+      "countyName": "Rich",
+      "outCountPlan": 0,
+      "outCountUnplan": 1,
+      "custOutPlan": 0,
+      "custOutUnplan": 1
+    },
+    {
       "countyName": "Salt Lake",
       "outCountPlan": 8,
-      "outCountUnplan": 6,
+      "outCountUnplan": 5,
       "custOutPlan": 459,
-      "custOutUnplan": 14
+      "custOutUnplan": 13
     },
     {
       "countyName": "Summit",
@@ -372,9 +398,9 @@
     {
       "countyName": "Utah",
       "outCountPlan": 2,
-      "outCountUnplan": 1,
-      "custOutPlan": 90,
-      "custOutUnplan": 1
+      "outCountUnplan": 2,
+      "custOutPlan": 91,
+      "custOutUnplan": 122
     },
     {
       "countyName": "Washington",
