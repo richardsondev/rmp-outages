@@ -1,7 +1,19 @@
 {
-  "count": 18,
-  "totalState": 79,
+  "count": 17,
+  "totalState": 70,
   "outages": [
+    {
+      "icon": "standard",
+      "longitude": -111.783,
+      "latitude": 40.368,
+      "etr": "Before 10:30 PM on 12/03",
+      "outCount": 1,
+      "custOut": 1,
+      "cause": "Investigating",
+      "crewStatus": "Crews Notified",
+      "reported": "07:57 PM on 12/03",
+      "zip": "84003"
+    },
     {
       "icon": "standard",
       "longitude": -112.088,
@@ -68,23 +80,11 @@
       "latitude": 40.672,
       "etr": "Before 11:00 PM on 12/03",
       "outCount": 1,
-      "custOut": 1,
-      "cause": "Investigating",
+      "custOut": 2,
+      "cause": "Vehicle Accident",
       "crewStatus": "Crews Notified",
       "reported": "07:41 PM on 12/03",
       "zip": "84129"
-    },
-    {
-      "icon": "standard",
-      "longitude": -111.919,
-      "latitude": 40.672,
-      "etr": "Before 09:00 PM on 12/03",
-      "outCount": 1,
-      "custOut": 1,
-      "cause": "Investigating",
-      "crewStatus": "Crews Arrived",
-      "reported": "02:26 PM on 12/03",
-      "zip": "84123"
     },
     {
       "icon": "standard",
@@ -111,13 +111,13 @@
       "zip": "84120"
     },
     {
-      "icon": "standard",
+      "icon": "planned",
       "longitude": -111.901,
       "latitude": 40.701,
       "etr": "Before 09:30 PM on 12/03",
-      "outCount": 2,
-      "custOut": 17,
-      "cause": "Multiple outages in the area",
+      "outCount": 1,
+      "custOut": 7,
+      "cause": "Planned Maintenance",
       "crewStatus": "Crews Arrived",
       "reported": "02:56 PM on 12/03",
       "zip": "84115"
@@ -197,6 +197,13 @@
   ],
   "zips": [
     {
+      "zipCode": "84003",
+      "outCountPlan": 0,
+      "outCountUnplan": 1,
+      "custOutPlan": 0,
+      "custOutUnplan": 1
+    },
+    {
       "zipCode": "84044",
       "outCountPlan": 2,
       "outCountUnplan": 0,
@@ -255,9 +262,9 @@
     {
       "zipCode": "84115",
       "outCountPlan": 1,
-      "outCountUnplan": 1,
+      "outCountUnplan": 0,
       "custOutPlan": 7,
-      "custOutUnplan": 10
+      "custOutUnplan": 0
     },
     {
       "zipCode": "84116",
@@ -288,27 +295,27 @@
       "custOutUnplan": 1
     },
     {
-      "zipCode": "84123",
-      "outCountPlan": 0,
-      "outCountUnplan": 1,
-      "custOutPlan": 0,
-      "custOutUnplan": 1
-    },
-    {
       "zipCode": "84129",
       "outCountPlan": 0,
       "outCountUnplan": 1,
       "custOutPlan": 0,
-      "custOutUnplan": 1
+      "custOutUnplan": 2
     }
   ],
   "counties": [
     {
       "countyName": "Salt Lake",
       "outCountPlan": 3,
-      "outCountUnplan": 15,
+      "outCountUnplan": 13,
       "custOutPlan": 9,
-      "custOutUnplan": 70
+      "custOutUnplan": 60
+    },
+    {
+      "countyName": "Utah",
+      "outCountPlan": 0,
+      "outCountUnplan": 1,
+      "custOutPlan": 0,
+      "custOutUnplan": 1
     }
   ]
 }
