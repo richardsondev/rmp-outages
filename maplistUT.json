@@ -1,18 +1,18 @@
 {
-  "count": 15,
-  "totalState": 82,
+  "count": 13,
+  "totalState": 16,
   "outages": [
     {
-      "icon": "standard",
-      "longitude": -111.821,
-      "latitude": 40.383,
+      "icon": "planned",
+      "longitude": -111.744,
+      "latitude": 40.325,
       "etr": "Assessing",
       "outCount": 1,
-      "custOut": 1,
-      "cause": "Vehicle Accident",
+      "custOut": 4,
+      "cause": "Planned Maintenance",
       "crewStatus": "Crews Arrived",
-      "reported": "07:53 PM on 12/04",
-      "zip": "84003"
+      "reported": "11:19 PM on 12/04",
+      "zip": "84042"
     },
     {
       "icon": "standard",
@@ -34,7 +34,7 @@
       "outCount": 1,
       "custOut": 1,
       "cause": "Investigating",
-      "crewStatus": "Crews Notified",
+      "crewStatus": "Crews Arrived",
       "reported": "09:46 PM on 12/04",
       "zip": "84065"
     },
@@ -76,25 +76,13 @@
     },
     {
       "icon": "standard",
-      "longitude": -111.919,
-      "latitude": 40.672,
-      "etr": "Before 11:30 PM on 12/04",
-      "outCount": 1,
-      "custOut": 1,
-      "cause": "Investigating",
-      "crewStatus": "Crews Arrived",
-      "reported": "07:08 PM on 12/04",
-      "zip": "84123"
-    },
-    {
-      "icon": "standard",
       "longitude": -111.901,
       "latitude": 40.701,
       "etr": "Before 01:00 AM on 12/05",
       "outCount": 1,
       "custOut": 1,
       "cause": "Investigating",
-      "crewStatus": "Crews Notified",
+      "crewStatus": "Crews Arrived",
       "reported": "09:58 PM on 12/04",
       "zip": "84115"
     },
@@ -109,18 +97,6 @@
       "crewStatus": "Crews Notified",
       "reported": "10:20 PM on 12/04",
       "zip": "84101, 84180"
-    },
-    {
-      "icon": "standard",
-      "longitude": -111.799,
-      "latitude": 41.76,
-      "etr": "Before 12:00 AM on 12/05",
-      "outCount": 1,
-      "custOut": 68,
-      "cause": "Investigating",
-      "crewStatus": "Crews Arrived",
-      "reported": "09:06 PM on 12/04",
-      "zip": "84341"
     },
     {
       "icon": "standard",
@@ -150,7 +126,7 @@
       "icon": "standard",
       "longitude": -111.86,
       "latitude": 41.948,
-      "etr": "Before 02:00 AM on 12/05",
+      "etr": "Before 05:00 AM on 12/05",
       "outCount": 1,
       "custOut": 1,
       "cause": "Investigating",
@@ -162,7 +138,7 @@
       "icon": "standard",
       "longitude": -111.86,
       "latitude": 41.977,
-      "etr": "Before 12:30 AM on 12/05",
+      "etr": "Before 03:00 AM on 12/05",
       "outCount": 1,
       "custOut": 1,
       "cause": "Investigating",
@@ -173,11 +149,11 @@
   ],
   "zips": [
     {
-      "zipCode": "84003",
-      "outCountPlan": 0,
-      "outCountUnplan": 1,
-      "custOutPlan": 0,
-      "custOutUnplan": 1
+      "zipCode": "84042",
+      "outCountPlan": 1,
+      "outCountUnplan": 0,
+      "custOutPlan": 4,
+      "custOutUnplan": 0
     },
     {
       "zipCode": "84065",
@@ -229,13 +205,6 @@
       "custOutUnplan": 1
     },
     {
-      "zipCode": "84123",
-      "outCountPlan": 0,
-      "outCountUnplan": 1,
-      "custOutPlan": 0,
-      "custOutUnplan": 1
-    },
-    {
       "zipCode": "84180",
       "outCountPlan": 0,
       "outCountUnplan": 1,
@@ -262,13 +231,6 @@
       "outCountUnplan": 1,
       "custOutPlan": 0,
       "custOutUnplan": 1
-    },
-    {
-      "zipCode": "84341",
-      "outCountPlan": 0,
-      "outCountUnplan": 1,
-      "custOutPlan": 0,
-      "custOutUnplan": 68
     }
   ],
   "counties": [
@@ -282,16 +244,16 @@
     {
       "countyName": "Cache",
       "outCountPlan": 0,
-      "outCountUnplan": 4,
+      "outCountUnplan": 3,
       "custOutPlan": 0,
-      "custOutUnplan": 71
+      "custOutUnplan": 3
     },
     {
       "countyName": "Salt Lake",
       "outCountPlan": 0,
-      "outCountUnplan": 8,
+      "outCountUnplan": 7,
       "custOutPlan": 0,
-      "custOutUnplan": 8
+      "custOutUnplan": 7
     },
     {
       "countyName": "Tooele",
@@ -302,10 +264,10 @@
     },
     {
       "countyName": "Utah",
-      "outCountPlan": 0,
-      "outCountUnplan": 1,
-      "custOutPlan": 0,
-      "custOutUnplan": 1
+      "outCountPlan": 1,
+      "outCountUnplan": 0,
+      "custOutPlan": 4,
+      "custOutUnplan": 0
     }
   ]
 }
