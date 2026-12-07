@@ -1,7 +1,19 @@
 {
-  "count": 3,
-  "totalState": 4,
+  "count": 4,
+  "totalState": 5,
   "outages": [
+    {
+      "icon": "standard",
+      "longitude": -110.102,
+      "latitude": 41.984,
+      "etr": "Before 09:30 AM on 12/07",
+      "outCount": 2,
+      "custOut": 2,
+      "cause": "Investigating",
+      "crewStatus": "Crews Notified",
+      "reported": "06:30 AM on 12/07",
+      "zip": "83101"
+    },
     {
       "icon": "standard",
       "longitude": -110.918,
@@ -13,27 +25,15 @@
       "crewStatus": "Crews Notified",
       "reported": "08:07 PM on 12/06",
       "zip": "83114"
-    },
-    {
-      "icon": "standard",
-      "longitude": -107.517,
-      "latitude": 42.369,
-      "etr": "Assessing",
-      "outCount": 1,
-      "custOut": 1,
-      "cause": "Investigating",
-      "crewStatus": "Crews Notified",
-      "reported": "11:08 PM on 12/06",
-      "zip": "82301"
     }
   ],
   "zips": [
     {
-      "zipCode": "82301",
+      "zipCode": "83101",
       "outCountPlan": 0,
-      "outCountUnplan": 1,
+      "outCountUnplan": 2,
       "custOutPlan": 0,
-      "custOutUnplan": 1
+      "custOutUnplan": 2
     },
     {
       "zipCode": "83114",
@@ -45,18 +45,11 @@
   ],
   "counties": [
     {
-      "countyName": "Carbon",
-      "outCountPlan": 0,
-      "outCountUnplan": 1,
-      "custOutPlan": 0,
-      "custOutUnplan": 1
-    },
-    {
       "countyName": "Lincoln",
       "outCountPlan": 0,
-      "outCountUnplan": 2,
+      "outCountUnplan": 4,
       "custOutPlan": 0,
-      "custOutUnplan": 3
+      "custOutUnplan": 5
     }
   ]
 }
