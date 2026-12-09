@@ -1,6 +1,6 @@
 {
-  "count": 2,
-  "totalState": 2,
+  "count": 3,
+  "totalState": 3,
   "outages": [
     {
       "icon": "standard",
@@ -25,11 +25,30 @@
       "crewStatus": "Crews Notified",
       "reported": "08:01 AM on 12/09",
       "zip": "82401"
+    },
+    {
+      "icon": "standard",
+      "longitude": -109.063,
+      "latitude": 44.493,
+      "etr": "Before 11:30 AM on 12/09",
+      "outCount": 1,
+      "custOut": 1,
+      "cause": "Investigating",
+      "crewStatus": "Crews Notified",
+      "reported": "08:30 AM on 12/09",
+      "zip": "82414"
     }
   ],
   "zips": [
     {
       "zipCode": "82401",
+      "outCountPlan": 0,
+      "outCountUnplan": 1,
+      "custOutPlan": 0,
+      "custOutUnplan": 1
+    },
+    {
+      "zipCode": "82414",
       "outCountPlan": 0,
       "outCountUnplan": 1,
       "custOutPlan": 0,
@@ -44,6 +63,13 @@
     }
   ],
   "counties": [
+    {
+      "countyName": "Park",
+      "outCountPlan": 0,
+      "outCountUnplan": 1,
+      "custOutPlan": 0,
+      "custOutUnplan": 1
+    },
     {
       "countyName": "Sweetwater",
       "outCountPlan": 0,
