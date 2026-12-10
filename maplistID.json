@@ -1,16 +1,28 @@
 {
-  "count": 1,
-  "totalState": 3,
+  "count": 2,
+  "totalState": 4,
   "outages": [
     {
       "icon": "standard",
-      "longitude": -111.446,
-      "latitude": 43.849,
-      "etr": "Before 12:00 PM on 12/10",
+      "longitude": -112.133,
+      "latitude": 43.634,
+      "etr": "Before 11:30 AM on 12/10",
       "outCount": 1,
-      "custOut": 3,
+      "custOut": 1,
       "cause": "Investigating",
       "crewStatus": "Crews Notified",
+      "reported": "08:58 AM on 12/10",
+      "zip": "83444"
+    },
+    {
+      "icon": "planned",
+      "longitude": -111.446,
+      "latitude": 43.849,
+      "etr": "Before 01:00 PM on 12/10",
+      "outCount": 1,
+      "custOut": 3,
+      "cause": "Planned Maintenance",
+      "crewStatus": "Crews Arrived",
       "reported": "08:43 AM on 12/10",
       "zip": "83436"
     }
@@ -18,19 +30,33 @@
   "zips": [
     {
       "zipCode": "83436",
+      "outCountPlan": 1,
+      "outCountUnplan": 0,
+      "custOutPlan": 3,
+      "custOutUnplan": 0
+    },
+    {
+      "zipCode": "83444",
       "outCountPlan": 0,
       "outCountUnplan": 1,
       "custOutPlan": 0,
-      "custOutUnplan": 3
+      "custOutUnplan": 1
     }
   ],
   "counties": [
     {
-      "countyName": "Madison",
+      "countyName": "Jefferson",
       "outCountPlan": 0,
       "outCountUnplan": 1,
       "custOutPlan": 0,
-      "custOutUnplan": 3
+      "custOutUnplan": 1
+    },
+    {
+      "countyName": "Madison",
+      "outCountPlan": 1,
+      "outCountUnplan": 0,
+      "custOutPlan": 3,
+      "custOutUnplan": 0
     }
   ]
 }
