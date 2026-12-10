@@ -1,6 +1,6 @@
 {
-  "count": 29,
-  "totalState": 597,
+  "count": 30,
+  "totalState": 604,
   "outages": [
     {
       "icon": "planned",
@@ -18,7 +18,7 @@
       "icon": "planned",
       "longitude": -112.08,
       "latitude": 38.757,
-      "etr": "Before 10:00 AM on 12/10",
+      "etr": "Assessing",
       "outCount": 1,
       "custOut": 50,
       "cause": "Planned Maintenance",
@@ -27,16 +27,16 @@
       "zip": "84701"
     },
     {
-      "icon": "standard",
-      "longitude": -112.629,
-      "latitude": 39.316,
-      "etr": "Before 12:30 PM on 12/10",
+      "icon": "planned",
+      "longitude": -111.825,
+      "latitude": 39.15,
+      "etr": "Before 03:00 PM on 12/10",
       "outCount": 1,
-      "custOut": 3,
-      "cause": "Investigating",
-      "crewStatus": "Crews Notified",
-      "reported": "09:43 AM on 12/10",
-      "zip": "84624"
+      "custOut": 1,
+      "cause": "Planned Maintenance",
+      "crewStatus": "Crews Arrived",
+      "reported": "10:00 AM on 12/10",
+      "zip": "84634"
     },
     {
       "icon": "standard",
@@ -54,7 +54,7 @@
       "icon": "standard",
       "longitude": -111.706,
       "latitude": 40.282,
-      "etr": "Assessing",
+      "etr": "Before 12:30 PM on 12/10",
       "outCount": 1,
       "custOut": 1,
       "cause": "Investigating",
@@ -63,13 +63,13 @@
       "zip": "84058"
     },
     {
-      "icon": "planned",
+      "icon": "standard",
       "longitude": -111.687,
       "latitude": 40.297,
       "etr": "Before 03:00 PM on 12/10",
-      "outCount": 1,
-      "custOut": 5,
-      "cause": "Planned Maintenance",
+      "outCount": 2,
+      "custOut": 13,
+      "cause": "Multiple outages in the area",
       "crewStatus": "Crews Arrived",
       "reported": "09:19 AM on 12/10",
       "zip": "84057"
@@ -118,7 +118,7 @@
       "outCount": 1,
       "custOut": 51,
       "cause": "Investigating",
-      "crewStatus": "Crews Notified",
+      "crewStatus": "Crews Arrived",
       "reported": "01:12 AM on 12/10",
       "zip": "84093"
     },
@@ -126,11 +126,11 @@
       "icon": "standard",
       "longitude": -111.823,
       "latitude": 40.586,
-      "etr": "Before 10:00 AM on 12/10",
+      "etr": "Before 12:00 PM on 12/10",
       "outCount": 1,
       "custOut": 1,
       "cause": "Investigating",
-      "crewStatus": "Crews Notified",
+      "crewStatus": "Crews Arrived",
       "reported": "07:00 AM on 12/10",
       "zip": "84093"
     },
@@ -267,6 +267,18 @@
       "zip": "84017"
     },
     {
+      "icon": "planned",
+      "longitude": -111.903,
+      "latitude": 40.875,
+      "etr": "Assessing",
+      "outCount": 1,
+      "custOut": 2,
+      "cause": "Planned Maintenance",
+      "crewStatus": "Crews Arrived",
+      "reported": "10:07 AM on 12/10",
+      "zip": "84087"
+    },
+    {
       "icon": "standard",
       "longitude": -111.264,
       "latitude": 40.944,
@@ -328,18 +340,6 @@
     },
     {
       "icon": "planned",
-      "longitude": -112.458,
-      "latitude": 41.797,
-      "etr": "Before 10:30 AM on 12/10",
-      "outCount": 1,
-      "custOut": 1,
-      "cause": "Planned Maintenance",
-      "crewStatus": "Crews Arrived",
-      "reported": "09:03 AM on 12/10",
-      "zip": "84316"
-    },
-    {
-      "icon": "planned",
       "longitude": -111.782,
       "latitude": 41.949,
       "etr": "Before 02:00 PM on 12/10",
@@ -383,9 +383,9 @@
     {
       "zipCode": "84057",
       "outCountPlan": 1,
-      "outCountUnplan": 0,
+      "outCountUnplan": 1,
       "custOutPlan": 5,
-      "custOutUnplan": 0
+      "custOutUnplan": 8
     },
     {
       "zipCode": "84058",
@@ -414,6 +414,13 @@
       "outCountUnplan": 1,
       "custOutPlan": 0,
       "custOutUnplan": 1
+    },
+    {
+      "zipCode": "84087",
+      "outCountPlan": 1,
+      "outCountUnplan": 0,
+      "custOutPlan": 2,
+      "custOutUnplan": 0
     },
     {
       "zipCode": "84088",
@@ -465,13 +472,6 @@
       "custOutUnplan": 2
     },
     {
-      "zipCode": "84316",
-      "outCountPlan": 1,
-      "outCountUnplan": 0,
-      "custOutPlan": 1,
-      "custOutUnplan": 0
-    },
-    {
       "zipCode": "84320",
       "outCountPlan": 1,
       "outCountUnplan": 0,
@@ -507,11 +507,11 @@
       "custOutUnplan": 1
     },
     {
-      "zipCode": "84624",
-      "outCountPlan": 0,
-      "outCountUnplan": 1,
-      "custOutPlan": 0,
-      "custOutUnplan": 3
+      "zipCode": "84634",
+      "outCountPlan": 1,
+      "outCountUnplan": 0,
+      "custOutPlan": 1,
+      "custOutUnplan": 0
     },
     {
       "zipCode": "84701",
@@ -530,13 +530,6 @@
   ],
   "counties": [
     {
-      "countyName": "Box Elder",
-      "outCountPlan": 1,
-      "outCountUnplan": 0,
-      "custOutPlan": 1,
-      "custOutUnplan": 0
-    },
-    {
       "countyName": "Cache",
       "outCountPlan": 1,
       "outCountUnplan": 0,
@@ -552,9 +545,9 @@
     },
     {
       "countyName": "Davis",
-      "outCountPlan": 0,
+      "outCountPlan": 1,
       "outCountUnplan": 1,
-      "custOutPlan": 0,
+      "custOutPlan": 2,
       "custOutUnplan": 8
     },
     {
@@ -565,18 +558,18 @@
       "custOutUnplan": 0
     },
     {
-      "countyName": "Millard",
-      "outCountPlan": 0,
-      "outCountUnplan": 1,
-      "custOutPlan": 0,
-      "custOutUnplan": 3
-    },
-    {
       "countyName": "Salt Lake",
       "outCountPlan": 6,
       "outCountUnplan": 7,
       "custOutPlan": 320,
       "custOutUnplan": 64
+    },
+    {
+      "countyName": "Sanpete",
+      "outCountPlan": 1,
+      "outCountUnplan": 0,
+      "custOutPlan": 1,
+      "custOutUnplan": 0
     },
     {
       "countyName": "Sevier",
@@ -602,9 +595,9 @@
     {
       "countyName": "Utah",
       "outCountPlan": 1,
-      "outCountUnplan": 2,
+      "outCountUnplan": 3,
       "custOutPlan": 5,
-      "custOutUnplan": 2
+      "custOutUnplan": 10
     },
     {
       "countyName": "Weber",
