@@ -1,6 +1,6 @@
 {
-  "count": 19,
-  "totalState": 262,
+  "count": 21,
+  "totalState": 270,
   "outages": [
     {
       "icon": "standard",
@@ -27,16 +27,28 @@
       "zip": "84065"
     },
     {
-      "icon": "planned",
+      "icon": "standard",
       "longitude": -111.86,
       "latitude": 40.527,
-      "etr": "Before 07:30 PM on 12/13",
-      "outCount": 1,
-      "custOut": 5,
-      "cause": "Planned Maintenance",
+      "etr": "Before 08:30 PM on 12/13",
+      "outCount": 3,
+      "custOut": 13,
+      "cause": "Multiple outages in the area",
       "crewStatus": "Crews Arrived",
       "reported": "03:17 PM on 12/13",
       "zip": "84020"
+    },
+    {
+      "icon": "standard",
+      "longitude": -112.451,
+      "latitude": 40.594,
+      "etr": "Assessing",
+      "outCount": 1,
+      "custOut": 1,
+      "cause": "Investigating",
+      "crewStatus": "Crews Notified",
+      "reported": "04:13 PM on 12/13",
+      "zip": "84029"
     },
     {
       "icon": "standard",
@@ -72,18 +84,6 @@
       "cause": "Investigating",
       "crewStatus": "Crews Notified",
       "reported": "11:27 AM on 12/13",
-      "zip": "84081"
-    },
-    {
-      "icon": "standard",
-      "longitude": -112.033,
-      "latitude": 40.627,
-      "etr": "Before 07:00 PM on 12/13",
-      "outCount": 1,
-      "custOut": 1,
-      "cause": "Investigating",
-      "crewStatus": "Crews Arrived",
-      "reported": "03:33 PM on 12/13",
       "zip": "84081"
     },
     {
@@ -210,7 +210,7 @@
       "icon": "standard",
       "longitude": -111.986,
       "latitude": 41.295,
-      "etr": "Before 04:00 PM on 12/13",
+      "etr": "Assessing",
       "outCount": 1,
       "custOut": 1,
       "cause": "Damaged Equipment",
@@ -225,7 +225,7 @@
       "etr": "Before 05:30 PM on 12/13",
       "outCount": 1,
       "custOut": 1,
-      "cause": "Investigating",
+      "cause": "Emergency Repair",
       "crewStatus": "Crews Arrived",
       "reported": "02:38 PM on 12/13",
       "zip": "84341"
@@ -242,9 +242,16 @@
     {
       "zipCode": "84020",
       "outCountPlan": 1,
-      "outCountUnplan": 0,
+      "outCountUnplan": 2,
       "custOutPlan": 5,
-      "custOutUnplan": 0
+      "custOutUnplan": 8
+    },
+    {
+      "zipCode": "84029",
+      "outCountPlan": 0,
+      "outCountUnplan": 1,
+      "custOutPlan": 0,
+      "custOutUnplan": 1
     },
     {
       "zipCode": "84047",
@@ -284,9 +291,9 @@
     {
       "zipCode": "84081",
       "outCountPlan": 0,
-      "outCountUnplan": 2,
+      "outCountUnplan": 1,
       "custOutPlan": 0,
-      "custOutUnplan": 2
+      "custOutUnplan": 1
     },
     {
       "zipCode": "84084",
@@ -377,9 +384,9 @@
     {
       "countyName": "Salt Lake",
       "outCountPlan": 1,
-      "outCountUnplan": 8,
+      "outCountUnplan": 9,
       "custOutPlan": 5,
-      "custOutUnplan": 13
+      "custOutUnplan": 20
     },
     {
       "countyName": "Sanpete",
@@ -394,6 +401,13 @@
       "outCountUnplan": 2,
       "custOutPlan": 0,
       "custOutUnplan": 2
+    },
+    {
+      "countyName": "Tooele",
+      "outCountPlan": 0,
+      "outCountUnplan": 1,
+      "custOutPlan": 0,
+      "custOutUnplan": 1
     },
     {
       "countyName": "Weber",
