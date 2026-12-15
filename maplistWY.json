@@ -1,7 +1,19 @@
 {
   "count": 4,
-  "totalState": 55,
+  "totalState": 56,
   "outages": [
+    {
+      "icon": "planned",
+      "longitude": -105.529,
+      "latitude": 41.285,
+      "etr": "Before 12:00 PM on 12/15",
+      "outCount": 1,
+      "custOut": 2,
+      "cause": "Planned Maintenance",
+      "crewStatus": "Crews Arrived",
+      "reported": "10:40 AM on 12/15",
+      "zip": "82070"
+    },
     {
       "icon": "standard",
       "longitude": -106.366,
@@ -13,18 +25,6 @@
       "crewStatus": "Crews Arrived",
       "reported": "08:03 AM on 12/15",
       "zip": "82601"
-    },
-    {
-      "icon": "standard",
-      "longitude": -108.76,
-      "latitude": 42.843,
-      "etr": "Before 10:30 AM on 12/15",
-      "outCount": 1,
-      "custOut": 1,
-      "cause": "Investigating",
-      "crewStatus": "Crews Notified",
-      "reported": "09:33 AM on 12/15",
-      "zip": "82520"
     },
     {
       "icon": "standard",
@@ -41,11 +41,11 @@
   ],
   "zips": [
     {
-      "zipCode": "82520",
-      "outCountPlan": 0,
-      "outCountUnplan": 1,
-      "custOutPlan": 0,
-      "custOutUnplan": 1
+      "zipCode": "82070",
+      "outCountPlan": 1,
+      "outCountUnplan": 0,
+      "custOutPlan": 2,
+      "custOutUnplan": 0
     },
     {
       "zipCode": "82601",
@@ -57,11 +57,11 @@
   ],
   "counties": [
     {
-      "countyName": "Fremont",
-      "outCountPlan": 0,
-      "outCountUnplan": 1,
-      "custOutPlan": 0,
-      "custOutUnplan": 1
+      "countyName": "Albany",
+      "outCountPlan": 1,
+      "outCountUnplan": 0,
+      "custOutPlan": 2,
+      "custOutUnplan": 0
     },
     {
       "countyName": "Natrona",
