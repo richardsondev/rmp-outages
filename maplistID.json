@@ -1,7 +1,19 @@
 {
-  "count": 1,
-  "totalState": 2,
+  "count": 6,
+  "totalState": 510,
   "outages": [
+    {
+      "icon": "planned",
+      "longitude": -111.881,
+      "latitude": 42.107,
+      "etr": "Before 12:00 PM on 12/16",
+      "outCount": 1,
+      "custOut": 2,
+      "cause": "Planned Maintenance",
+      "crewStatus": "Crews Notified",
+      "reported": "09:20 AM on 12/16",
+      "zip": "83263"
+    },
     {
       "icon": "planned",
       "longitude": -112.138,
@@ -13,14 +25,78 @@
       "crewStatus": "Crews Notified",
       "reported": "08:35 AM on 12/16",
       "zip": "83274"
+    },
+    {
+      "icon": "planned",
+      "longitude": -111.985,
+      "latitude": 43.715,
+      "etr": "Before 03:00 PM on 12/16",
+      "outCount": 1,
+      "custOut": 467,
+      "cause": "Planned Maintenance",
+      "crewStatus": "Crews Notified",
+      "reported": "09:01 AM on 12/16",
+      "zip": "83434, 83442, 83440"
+    },
+    {
+      "icon": "standard",
+      "longitude": -111.786,
+      "latitude": 43.818,
+      "etr": "Before 11:30 AM on 12/16",
+      "outCount": 2,
+      "custOut": 37,
+      "cause": "Investigating",
+      "crewStatus": "Crews Notified",
+      "reported": "08:47 AM on 12/16",
+      "zip": "83440"
+    },
+    {
+      "icon": "standard",
+      "longitude": -111.757,
+      "latitude": 43.913,
+      "etr": "Before 03:30 PM on 12/16",
+      "outCount": 1,
+      "custOut": 2,
+      "cause": "Damaged Equipment",
+      "crewStatus": "Crews Arrived",
+      "reported": "08:45 AM on 12/16",
+      "zip": "83440"
     }
   ],
   "zips": [
+    {
+      "zipCode": "83263",
+      "outCountPlan": 1,
+      "outCountUnplan": 0,
+      "custOutPlan": 2,
+      "custOutUnplan": 0
+    },
     {
       "zipCode": "83274",
       "outCountPlan": 1,
       "outCountUnplan": 0,
       "custOutPlan": 2,
+      "custOutUnplan": 0
+    },
+    {
+      "zipCode": "83434",
+      "outCountPlan": 1,
+      "outCountUnplan": 0,
+      "custOutPlan": 330,
+      "custOutUnplan": 0
+    },
+    {
+      "zipCode": "83440",
+      "outCountPlan": 1,
+      "outCountUnplan": 3,
+      "custOutPlan": 3,
+      "custOutUnplan": 39
+    },
+    {
+      "zipCode": "83442",
+      "outCountPlan": 1,
+      "outCountUnplan": 0,
+      "custOutPlan": 134,
       "custOutUnplan": 0
     }
   ],
@@ -31,6 +107,27 @@
       "outCountUnplan": 0,
       "custOutPlan": 2,
       "custOutUnplan": 0
+    },
+    {
+      "countyName": "Franklin",
+      "outCountPlan": 1,
+      "outCountUnplan": 0,
+      "custOutPlan": 2,
+      "custOutUnplan": 0
+    },
+    {
+      "countyName": "Jefferson",
+      "outCountPlan": 1,
+      "outCountUnplan": 0,
+      "custOutPlan": 312,
+      "custOutUnplan": 0
+    },
+    {
+      "countyName": "Madison",
+      "outCountPlan": 1,
+      "outCountUnplan": 3,
+      "custOutPlan": 155,
+      "custOutUnplan": 39
     }
   ]
 }
