@@ -1,7 +1,19 @@
 {
-  "count": 12,
-  "totalState": 661,
+  "count": 13,
+  "totalState": 432,
   "outages": [
+    {
+      "icon": "standard",
+      "longitude": -111.82,
+      "latitude": 40.354,
+      "etr": "Assessing",
+      "outCount": 1,
+      "custOut": 1,
+      "cause": "Investigating",
+      "crewStatus": "Crews Notified",
+      "reported": "08:08 PM on 12/16",
+      "zip": "84045"
+    },
     {
       "icon": "planned",
       "longitude": -111.937,
@@ -46,7 +58,7 @@
       "outCount": 1,
       "custOut": 1,
       "cause": "Investigating",
-      "crewStatus": "Crews Notified",
+      "crewStatus": "Crews Arrived",
       "reported": "06:37 PM on 12/16",
       "zip": "84081"
     },
@@ -88,27 +100,27 @@
     },
     {
       "icon": "standard",
-      "longitude": -111.596,
+      "longitude": -111.558,
       "latitude": 40.761,
       "etr": "Before 10:30 PM on 12/16",
-      "outCount": 1,
-      "custOut": 9,
+      "outCount": 3,
+      "custOut": 384,
       "cause": "Investigating",
       "crewStatus": "Crews Notified",
-      "reported": "06:03 PM on 12/16",
+      "reported": "05:57 PM on 12/16",
       "zip": "84098"
     },
     {
       "icon": "standard",
-      "longitude": -111.577,
-      "latitude": 40.761,
-      "etr": "Before 10:30 PM on 12/16",
-      "outCount": 2,
-      "custOut": 605,
+      "longitude": -111.925,
+      "latitude": 41.063,
+      "etr": "Before 11:00 PM on 12/16",
+      "outCount": 1,
+      "custOut": 1,
       "cause": "Investigating",
-      "crewStatus": "Crews Arrived",
-      "reported": "05:57 PM on 12/16",
-      "zip": "84098"
+      "crewStatus": "Crews Notified",
+      "reported": "07:51 PM on 12/16",
+      "zip": "84040"
     },
     {
       "icon": "standard",
@@ -121,23 +133,25 @@
       "crewStatus": "Crews Notified",
       "reported": "10:07 AM on 12/16",
       "zip": "84401"
-    },
-    {
-      "icon": "standard",
-      "longitude": -111.966,
-      "latitude": 41.28,
-      "etr": "Assessing",
-      "outCount": 1,
-      "custOut": 1,
-      "cause": "Fires",
-      "crewStatus": "Crews Notified",
-      "reported": "06:35 PM on 12/16",
-      "zip": "84404"
     }
   ],
   "zips": [
     {
+      "zipCode": "84040",
+      "outCountPlan": 0,
+      "outCountUnplan": 1,
+      "custOutPlan": 0,
+      "custOutUnplan": 1
+    },
+    {
       "zipCode": "84044",
+      "outCountPlan": 0,
+      "outCountUnplan": 1,
+      "custOutPlan": 0,
+      "custOutUnplan": 1
+    },
+    {
+      "zipCode": "84045",
       "outCountPlan": 0,
       "outCountUnplan": 1,
       "custOutPlan": 0,
@@ -169,7 +183,7 @@
       "outCountPlan": 0,
       "outCountUnplan": 3,
       "custOutPlan": 0,
-      "custOutUnplan": 614
+      "custOutUnplan": 384
     },
     {
       "zipCode": "84119",
@@ -191,16 +205,16 @@
       "outCountUnplan": 1,
       "custOutPlan": 0,
       "custOutUnplan": 32
-    },
+    }
+  ],
+  "counties": [
     {
-      "zipCode": "84404",
+      "countyName": "Davis",
       "outCountPlan": 0,
       "outCountUnplan": 1,
       "custOutPlan": 0,
       "custOutUnplan": 1
-    }
-  ],
-  "counties": [
+    },
     {
       "countyName": "Salt Lake",
       "outCountPlan": 1,
@@ -213,14 +227,21 @@
       "outCountPlan": 0,
       "outCountUnplan": 3,
       "custOutPlan": 0,
-      "custOutUnplan": 614
+      "custOutUnplan": 384
+    },
+    {
+      "countyName": "Utah",
+      "outCountPlan": 0,
+      "outCountUnplan": 1,
+      "custOutPlan": 0,
+      "custOutUnplan": 1
     },
     {
       "countyName": "Weber",
       "outCountPlan": 0,
-      "outCountUnplan": 2,
+      "outCountUnplan": 1,
       "custOutPlan": 0,
-      "custOutUnplan": 33
+      "custOutUnplan": 32
     }
   ]
 }
