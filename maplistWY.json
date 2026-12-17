@@ -1,6 +1,6 @@
 {
   "count": 3,
-  "totalState": 4,
+  "totalState": 3,
   "outages": [
     {
       "icon": "planned",
@@ -16,6 +16,18 @@
     },
     {
       "icon": "standard",
+      "longitude": -106.38,
+      "latitude": 42.815,
+      "etr": "Before 04:30 PM on 12/17",
+      "outCount": 1,
+      "custOut": 1,
+      "cause": "Investigating",
+      "crewStatus": "Crews Notified",
+      "reported": "01:21 PM on 12/17",
+      "zip": "82604"
+    },
+    {
+      "icon": "standard",
       "longitude": -105.907,
       "latitude": 42.869,
       "etr": "Before 11:00 PM on 12/17",
@@ -25,18 +37,6 @@
       "crewStatus": "Crews Arrived",
       "reported": "12:03 PM on 12/17",
       "zip": "82637"
-    },
-    {
-      "icon": "planned",
-      "longitude": -110.078,
-      "latitude": 42.991,
-      "etr": "Assessing",
-      "outCount": 1,
-      "custOut": 2,
-      "cause": "Planned Maintenance",
-      "crewStatus": "Crews Arrived",
-      "reported": "09:49 AM on 12/17",
-      "zip": "82941"
     }
   ],
   "zips": [
@@ -48,18 +48,18 @@
       "custOutUnplan": 0
     },
     {
-      "zipCode": "82637",
+      "zipCode": "82604",
       "outCountPlan": 0,
       "outCountUnplan": 1,
       "custOutPlan": 0,
       "custOutUnplan": 1
     },
     {
-      "zipCode": "82941",
-      "outCountPlan": 1,
-      "outCountUnplan": 0,
-      "custOutPlan": 2,
-      "custOutUnplan": 0
+      "zipCode": "82637",
+      "outCountPlan": 0,
+      "outCountUnplan": 1,
+      "custOutPlan": 0,
+      "custOutUnplan": 1
     }
   ],
   "counties": [
@@ -73,16 +73,9 @@
     {
       "countyName": "Natrona",
       "outCountPlan": 1,
-      "outCountUnplan": 0,
+      "outCountUnplan": 1,
       "custOutPlan": 1,
-      "custOutUnplan": 0
-    },
-    {
-      "countyName": "Sublette",
-      "outCountPlan": 1,
-      "outCountUnplan": 0,
-      "custOutPlan": 2,
-      "custOutUnplan": 0
+      "custOutUnplan": 1
     }
   ]
 }
