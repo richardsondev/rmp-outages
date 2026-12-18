@@ -1,7 +1,19 @@
 {
-  "count": 25,
-  "totalState": 113,
+  "count": 29,
+  "totalState": 117,
   "outages": [
+    {
+      "icon": "standard",
+      "longitude": -111.915,
+      "latitude": 38.961,
+      "etr": "Before 08:30 PM on 12/17",
+      "outCount": 1,
+      "custOut": 1,
+      "cause": "Investigating",
+      "crewStatus": "Crews Notified",
+      "reported": "05:42 PM on 12/17",
+      "zip": "84654"
+    },
     {
       "icon": "standard",
       "longitude": -111.934,
@@ -90,7 +102,7 @@
       "icon": "standard",
       "longitude": -111.805,
       "latitude": 40.629,
-      "etr": "Before 05:30 PM on 12/17",
+      "etr": "Assessing",
       "outCount": 1,
       "custOut": 9,
       "cause": "Damaged Line",
@@ -103,8 +115,8 @@
       "longitude": -111.614,
       "latitude": 40.63,
       "etr": "Before 09:00 PM on 12/17",
-      "outCount": 1,
-      "custOut": 1,
+      "outCount": 2,
+      "custOut": 2,
       "cause": "Investigating",
       "crewStatus": "Crews Notified",
       "reported": "02:52 PM on 12/17",
@@ -162,7 +174,7 @@
       "icon": "standard",
       "longitude": -111.958,
       "latitude": 40.686,
-      "etr": "Before 08:00 PM on 12/17",
+      "etr": "Assessing",
       "outCount": 2,
       "custOut": 2,
       "cause": "Investigating",
@@ -220,9 +232,21 @@
     },
     {
       "icon": "standard",
+      "longitude": -111.368,
+      "latitude": 40.748,
+      "etr": "Before 09:30 PM on 12/17",
+      "outCount": 1,
+      "custOut": 1,
+      "cause": "Investigating",
+      "crewStatus": "Crews Notified",
+      "reported": "05:29 PM on 12/17",
+      "zip": "84061"
+    },
+    {
+      "icon": "standard",
       "longitude": -111.903,
       "latitude": 40.846,
-      "etr": "Before 05:30 PM on 12/17",
+      "etr": "Assessing",
       "outCount": 1,
       "custOut": 1,
       "cause": "Investigating",
@@ -234,7 +258,7 @@
       "icon": "standard",
       "longitude": -111.885,
       "latitude": 40.919,
-      "etr": "Before 05:30 PM on 12/17",
+      "etr": "Assessing",
       "outCount": 1,
       "custOut": 1,
       "cause": "Investigating",
@@ -250,7 +274,7 @@
       "outCount": 1,
       "custOut": 1,
       "cause": "Investigating",
-      "crewStatus": "Crews Notified",
+      "crewStatus": "Crews Arrived",
       "reported": "04:45 PM on 12/17",
       "zip": "84403"
     },
@@ -276,6 +300,18 @@
       "cause": "Planned Maintenance",
       "crewStatus": "Crews Arrived",
       "reported": "09:17 AM on 12/17",
+      "zip": "84403"
+    },
+    {
+      "icon": "standard",
+      "longitude": -111.965,
+      "latitude": 41.208,
+      "etr": "Before 09:00 PM on 12/17",
+      "outCount": 1,
+      "custOut": 1,
+      "cause": "Investigating",
+      "crewStatus": "Crews Notified",
+      "reported": "05:41 PM on 12/17",
       "zip": "84403"
     }
   ],
@@ -321,6 +357,13 @@
       "outCountUnplan": 0,
       "custOutPlan": 31,
       "custOutUnplan": 0
+    },
+    {
+      "zipCode": "84061",
+      "outCountPlan": 0,
+      "outCountUnplan": 1,
+      "custOutPlan": 0,
+      "custOutUnplan": 1
     },
     {
       "zipCode": "84065",
@@ -395,16 +438,23 @@
     {
       "zipCode": "84121",
       "outCountPlan": 0,
-      "outCountUnplan": 2,
+      "outCountUnplan": 3,
       "custOutPlan": 0,
-      "custOutUnplan": 10
+      "custOutUnplan": 11
     },
     {
       "zipCode": "84403",
       "outCountPlan": 1,
-      "outCountUnplan": 2,
+      "outCountUnplan": 3,
       "custOutPlan": 10,
-      "custOutUnplan": 2
+      "custOutUnplan": 3
+    },
+    {
+      "zipCode": "84654",
+      "outCountPlan": 0,
+      "outCountUnplan": 1,
+      "custOutPlan": 0,
+      "custOutUnplan": 1
     }
   ],
   "counties": [
@@ -418,16 +468,23 @@
     {
       "countyName": "Salt Lake",
       "outCountPlan": 0,
-      "outCountUnplan": 17,
+      "outCountUnplan": 18,
       "custOutPlan": 0,
-      "custOutUnplan": 66
+      "custOutUnplan": 67
+    },
+    {
+      "countyName": "Sevier",
+      "outCountPlan": 0,
+      "outCountUnplan": 1,
+      "custOutPlan": 0,
+      "custOutUnplan": 1
     },
     {
       "countyName": "Summit",
       "outCountPlan": 1,
-      "outCountUnplan": 0,
+      "outCountUnplan": 1,
       "custOutPlan": 31,
-      "custOutUnplan": 0
+      "custOutUnplan": 1
     },
     {
       "countyName": "Utah",
@@ -439,9 +496,9 @@
     {
       "countyName": "Weber",
       "outCountPlan": 1,
-      "outCountUnplan": 2,
+      "outCountUnplan": 3,
       "custOutPlan": 10,
-      "custOutUnplan": 2
+      "custOutUnplan": 3
     }
   ]
 }
