@@ -1,6 +1,6 @@
 {
-  "count": 6,
-  "totalState": 830,
+  "count": 10,
+  "totalState": 850,
   "outages": [
     {
       "icon": "planned",
@@ -27,15 +27,27 @@
       "zip": "83263"
     },
     {
-      "icon": "planned",
+      "icon": "standard",
       "longitude": -112.133,
       "latitude": 43.381,
       "etr": "Before 01:00 PM on 12/18",
-      "outCount": 1,
-      "custOut": 24,
-      "cause": "Planned Maintenance",
+      "outCount": 3,
+      "custOut": 35,
+      "cause": "Multiple outages in the area",
       "crewStatus": "Crews Notified",
       "reported": "09:01 AM on 12/18",
+      "zip": "83274"
+    },
+    {
+      "icon": "planned",
+      "longitude": -112.119,
+      "latitude": 43.409,
+      "etr": "Before 03:00 PM on 12/18",
+      "outCount": 1,
+      "custOut": 2,
+      "cause": "Planned Maintenance",
+      "crewStatus": "Crews Arrived",
+      "reported": "09:25 AM on 12/18",
       "zip": "83274"
     },
     {
@@ -44,7 +56,7 @@
       "latitude": 43.541,
       "etr": "Before 12:00 PM on 12/18",
       "outCount": 1,
-      "custOut": 1,
+      "custOut": 3,
       "cause": "Investigating",
       "crewStatus": "Crews Notified",
       "reported": "09:06 AM on 12/18",
@@ -52,12 +64,24 @@
     },
     {
       "icon": "standard",
+      "longitude": -111.784,
+      "latitude": 43.63,
+      "etr": "Before 12:00 PM on 12/18",
+      "outCount": 1,
+      "custOut": 5,
+      "cause": "Emergency Repair",
+      "crewStatus": "Crews Arrived",
+      "reported": "09:18 AM on 12/18",
+      "zip": "83443"
+    },
+    {
+      "icon": "planned",
       "longitude": -112.124,
       "latitude": 43.712,
-      "etr": "Assessing",
+      "etr": "Before 12:30 PM on 12/18",
       "outCount": 2,
       "custOut": 796,
-      "cause": "Multiple outages in the area",
+      "cause": "Planned Maintenance",
       "crewStatus": "Crews Notified",
       "reported": "09:14 AM on 12/18",
       "zip": "83434, 83442, 83425, 83431, 83444, 83402"
@@ -80,17 +104,17 @@
     },
     {
       "zipCode": "83274",
-      "outCountPlan": 1,
-      "outCountUnplan": 0,
-      "custOutPlan": 24,
-      "custOutUnplan": 0
+      "outCountPlan": 2,
+      "outCountUnplan": 2,
+      "custOutPlan": 27,
+      "custOutUnplan": 10
     },
     {
       "zipCode": "83401",
       "outCountPlan": 0,
       "outCountUnplan": 1,
       "custOutPlan": 0,
-      "custOutUnplan": 1
+      "custOutUnplan": 3
     },
     {
       "zipCode": "83402",
@@ -101,10 +125,10 @@
     },
     {
       "zipCode": "83425",
-      "outCountPlan": 0,
-      "outCountUnplan": 1,
-      "custOutPlan": 0,
-      "custOutUnplan": 11
+      "outCountPlan": 1,
+      "outCountUnplan": 0,
+      "custOutPlan": 11,
+      "custOutUnplan": 0
     },
     {
       "zipCode": "83431",
@@ -115,10 +139,10 @@
     },
     {
       "zipCode": "83434",
-      "outCountPlan": 1,
-      "outCountUnplan": 1,
-      "custOutPlan": 1,
-      "custOutUnplan": 18
+      "outCountPlan": 2,
+      "outCountUnplan": 0,
+      "custOutPlan": 19,
+      "custOutUnplan": 0
     },
     {
       "zipCode": "83442",
@@ -128,11 +152,18 @@
       "custOutUnplan": 0
     },
     {
-      "zipCode": "83444",
-      "outCountPlan": 1,
+      "zipCode": "83443",
+      "outCountPlan": 0,
       "outCountUnplan": 1,
-      "custOutPlan": 160,
-      "custOutUnplan": 565
+      "custOutPlan": 0,
+      "custOutUnplan": 5
+    },
+    {
+      "zipCode": "83444",
+      "outCountPlan": 2,
+      "outCountUnplan": 0,
+      "custOutPlan": 725,
+      "custOutUnplan": 0
     }
   ],
   "counties": [
@@ -145,17 +176,17 @@
     },
     {
       "countyName": "Bingham",
-      "outCountPlan": 1,
-      "outCountUnplan": 0,
-      "custOutPlan": 24,
-      "custOutUnplan": 0
+      "outCountPlan": 2,
+      "outCountUnplan": 2,
+      "custOutPlan": 27,
+      "custOutUnplan": 10
     },
     {
       "countyName": "Bonneville",
       "outCountPlan": 0,
       "outCountUnplan": 1,
       "custOutPlan": 0,
-      "custOutUnplan": 1
+      "custOutUnplan": 3
     },
     {
       "countyName": "Franklin",
@@ -166,10 +197,10 @@
     },
     {
       "countyName": "Jefferson",
-      "outCountPlan": 1,
+      "outCountPlan": 2,
       "outCountUnplan": 1,
-      "custOutPlan": 202,
-      "custOutUnplan": 594
+      "custOutPlan": 796,
+      "custOutUnplan": 5
     }
   ]
 }
