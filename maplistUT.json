@@ -1,6 +1,6 @@
 {
-  "count": 5,
-  "totalState": 50,
+  "count": 8,
+  "totalState": 54,
   "outages": [
     {
       "icon": "standard",
@@ -16,13 +16,25 @@
     },
     {
       "icon": "standard",
+      "longitude": -112.318,
+      "latitude": 40.61,
+      "etr": "Before 11:30 PM on 12/20",
+      "outCount": 1,
+      "custOut": 1,
+      "cause": "Investigating",
+      "crewStatus": "Crews Notified",
+      "reported": "08:08 PM on 12/20",
+      "zip": "84074"
+    },
+    {
+      "icon": "standard",
       "longitude": -111.862,
       "latitude": 40.643,
       "etr": "Before 09:00 PM on 12/20",
       "outCount": 1,
       "custOut": 7,
       "cause": "Investigating",
-      "crewStatus": "Crews Arrived",
+      "crewStatus": "Crews Notified",
       "reported": "04:39 PM on 12/20",
       "zip": "84121"
     },
@@ -44,9 +56,9 @@
       "latitude": 40.658,
       "etr": "Before 11:30 PM on 12/20",
       "outCount": 1,
-      "custOut": 33,
+      "custOut": 34,
       "cause": "Investigating",
-      "crewStatus": "Crews Notified",
+      "crewStatus": "Crews Arrived",
       "reported": "06:56 PM on 12/20",
       "zip": "84117"
     },
@@ -54,18 +66,37 @@
       "icon": "standard",
       "longitude": -111.921,
       "latitude": 40.759,
-      "etr": "Before 08:00 PM on 12/20",
+      "etr": "Assessing",
       "outCount": 1,
       "custOut": 8,
       "cause": "Investigating",
       "crewStatus": "Crews Notified",
       "reported": "03:49 PM on 12/20",
       "zip": "84104"
+    },
+    {
+      "icon": "standard",
+      "longitude": -112.202,
+      "latitude": 41.285,
+      "etr": "Assessing",
+      "outCount": 2,
+      "custOut": 2,
+      "cause": "Investigating",
+      "crewStatus": "Crews Notified",
+      "reported": "08:11 PM on 12/20",
+      "zip": "84404"
     }
   ],
   "zips": [
     {
       "zipCode": "84045",
+      "outCountPlan": 0,
+      "outCountUnplan": 1,
+      "custOutPlan": 0,
+      "custOutUnplan": 1
+    },
+    {
+      "zipCode": "84074",
       "outCountPlan": 0,
       "outCountUnplan": 1,
       "custOutPlan": 0,
@@ -83,7 +114,7 @@
       "outCountPlan": 0,
       "outCountUnplan": 2,
       "custOutPlan": 0,
-      "custOutUnplan": 34
+      "custOutUnplan": 35
     },
     {
       "zipCode": "84121",
@@ -91,6 +122,13 @@
       "outCountUnplan": 1,
       "custOutPlan": 0,
       "custOutUnplan": 7
+    },
+    {
+      "zipCode": "84404",
+      "outCountPlan": 0,
+      "outCountUnplan": 2,
+      "custOutPlan": 0,
+      "custOutUnplan": 2
     }
   ],
   "counties": [
@@ -99,7 +137,14 @@
       "outCountPlan": 0,
       "outCountUnplan": 4,
       "custOutPlan": 0,
-      "custOutUnplan": 49
+      "custOutUnplan": 50
+    },
+    {
+      "countyName": "Tooele",
+      "outCountPlan": 0,
+      "outCountUnplan": 1,
+      "custOutPlan": 0,
+      "custOutUnplan": 1
     },
     {
       "countyName": "Utah",
@@ -107,6 +152,13 @@
       "outCountUnplan": 1,
       "custOutPlan": 0,
       "custOutUnplan": 1
+    },
+    {
+      "countyName": "Weber",
+      "outCountPlan": 0,
+      "outCountUnplan": 2,
+      "custOutPlan": 0,
+      "custOutUnplan": 2
     }
   ]
 }
