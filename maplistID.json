@@ -1,7 +1,19 @@
 {
-  "count": 6,
-  "totalState": 179,
+  "count": 7,
+  "totalState": 194,
   "outages": [
+    {
+      "icon": "planned",
+      "longitude": -112.233,
+      "latitude": 42.191,
+      "etr": "Before 01:00 PM on 12/21",
+      "outCount": 1,
+      "custOut": 15,
+      "cause": "Planned Maintenance",
+      "crewStatus": "Crews Arrived",
+      "reported": "09:50 AM on 12/21",
+      "zip": "83252"
+    },
     {
       "icon": "standard",
       "longitude": -111.507,
@@ -51,16 +63,16 @@
       "zip": "83402"
     },
     {
-      "icon": "standard",
-      "longitude": -111.786,
-      "latitude": 43.818,
-      "etr": "Before 11:30 AM on 12/21",
+      "icon": "planned",
+      "longitude": -111.965,
+      "latitude": 43.715,
+      "etr": "Before 12:30 PM on 12/21",
       "outCount": 1,
       "custOut": 1,
-      "cause": "Investigating",
+      "cause": "Planned Maintenance",
       "crewStatus": "Crews Arrived",
-      "reported": "08:42 AM on 12/21",
-      "zip": "83440"
+      "reported": "09:51 AM on 12/21",
+      "zip": "83442"
     },
     {
       "icon": "standard",
@@ -76,6 +88,13 @@
     }
   ],
   "zips": [
+    {
+      "zipCode": "83252",
+      "outCountPlan": 1,
+      "outCountUnplan": 0,
+      "custOutPlan": 15,
+      "custOutUnplan": 0
+    },
     {
       "zipCode": "83274",
       "outCountPlan": 1,
@@ -112,11 +131,11 @@
       "custOutUnplan": 1
     },
     {
-      "zipCode": "83440",
-      "outCountPlan": 0,
-      "outCountUnplan": 1,
-      "custOutPlan": 0,
-      "custOutUnplan": 1
+      "zipCode": "83442",
+      "outCountPlan": 1,
+      "outCountUnplan": 0,
+      "custOutPlan": 1,
+      "custOutUnplan": 0
     }
   ],
   "counties": [
@@ -143,17 +162,24 @@
     },
     {
       "countyName": "Jefferson",
+      "outCountPlan": 1,
+      "outCountUnplan": 1,
+      "custOutPlan": 1,
+      "custOutUnplan": 1
+    },
+    {
+      "countyName": "Madison",
       "outCountPlan": 0,
       "outCountUnplan": 1,
       "custOutPlan": 0,
       "custOutUnplan": 1
     },
     {
-      "countyName": "Madison",
-      "outCountPlan": 0,
-      "outCountUnplan": 2,
-      "custOutPlan": 0,
-      "custOutUnplan": 2
+      "countyName": "Oneida",
+      "outCountPlan": 1,
+      "outCountUnplan": 0,
+      "custOutPlan": 15,
+      "custOutUnplan": 0
     }
   ]
 }
