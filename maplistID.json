@@ -1,6 +1,6 @@
 {
-  "count": 5,
-  "totalState": 23,
+  "count": 7,
+  "totalState": 58,
   "outages": [
     {
       "icon": "standard",
@@ -39,16 +39,40 @@
       "zip": "83234"
     },
     {
-      "icon": "standard",
+      "icon": "planned",
       "longitude": -112.181,
       "latitude": 42.503,
       "etr": "Before 03:00 PM on 12/28",
       "outCount": 1,
-      "custOut": 10,
-      "cause": "Emergency Repair",
+      "custOut": 11,
+      "cause": "Planned Maintenance",
       "crewStatus": "Crews Notified",
       "reported": "11:58 AM on 12/28",
       "zip": "83234"
+    },
+    {
+      "icon": "standard",
+      "longitude": -111.961,
+      "latitude": 43.469,
+      "etr": "Before 03:00 PM on 12/28",
+      "outCount": 1,
+      "custOut": 1,
+      "cause": "Investigating",
+      "crewStatus": "Crews Notified",
+      "reported": "12:21 PM on 12/28",
+      "zip": "83406"
+    },
+    {
+      "icon": "standard",
+      "longitude": -111.786,
+      "latitude": 43.818,
+      "etr": "Assessing",
+      "outCount": 1,
+      "custOut": 33,
+      "cause": "Investigating",
+      "crewStatus": "Crews Notified",
+      "reported": "12:28 PM on 12/28",
+      "zip": "83440"
     },
     {
       "icon": "standard",
@@ -66,10 +90,10 @@
   "zips": [
     {
       "zipCode": "83234",
-      "outCountPlan": 1,
-      "outCountUnplan": 1,
-      "custOutPlan": 1,
-      "custOutUnplan": 10
+      "outCountPlan": 2,
+      "outCountUnplan": 0,
+      "custOutPlan": 12,
+      "custOutUnplan": 0
     },
     {
       "zipCode": "83254",
@@ -86,20 +110,34 @@
       "custOutUnplan": 1
     },
     {
+      "zipCode": "83406",
+      "outCountPlan": 0,
+      "outCountUnplan": 1,
+      "custOutPlan": 0,
+      "custOutUnplan": 1
+    },
+    {
       "zipCode": "83421",
       "outCountPlan": 0,
       "outCountUnplan": 1,
       "custOutPlan": 0,
       "custOutUnplan": 1
+    },
+    {
+      "zipCode": "83440",
+      "outCountPlan": 0,
+      "outCountUnplan": 1,
+      "custOutPlan": 0,
+      "custOutUnplan": 33
     }
   ],
   "counties": [
     {
       "countyName": "Bannock",
-      "outCountPlan": 1,
-      "outCountUnplan": 1,
-      "custOutPlan": 1,
-      "custOutUnplan": 10
+      "outCountPlan": 2,
+      "outCountUnplan": 0,
+      "custOutPlan": 12,
+      "custOutUnplan": 0
     },
     {
       "countyName": "Bear Lake",
@@ -107,6 +145,13 @@
       "outCountUnplan": 1,
       "custOutPlan": 0,
       "custOutUnplan": 10
+    },
+    {
+      "countyName": "Bonneville",
+      "outCountPlan": 0,
+      "outCountUnplan": 1,
+      "custOutPlan": 0,
+      "custOutUnplan": 1
     },
     {
       "countyName": "Franklin",
@@ -121,6 +166,13 @@
       "outCountUnplan": 1,
       "custOutPlan": 0,
       "custOutUnplan": 1
+    },
+    {
+      "countyName": "Madison",
+      "outCountPlan": 0,
+      "outCountUnplan": 1,
+      "custOutPlan": 0,
+      "custOutUnplan": 33
     }
   ]
 }
