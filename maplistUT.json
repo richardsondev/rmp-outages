@@ -1,6 +1,6 @@
 {
-  "count": 8,
-  "totalState": 62,
+  "count": 10,
+  "totalState": 70,
   "outages": [
     {
       "icon": "planned",
@@ -52,6 +52,18 @@
     },
     {
       "icon": "standard",
+      "longitude": -111.996,
+      "latitude": 40.686,
+      "etr": "Before 12:00 PM on 12/28",
+      "outCount": 1,
+      "custOut": 1,
+      "cause": "Investigating",
+      "crewStatus": "Crews Notified",
+      "reported": "08:46 AM on 12/28",
+      "zip": "84120"
+    },
+    {
+      "icon": "standard",
       "longitude": -112.016,
       "latitude": 40.773,
       "etr": "Before 11:30 AM on 12/28",
@@ -75,16 +87,28 @@
       "zip": "84050"
     },
     {
-      "icon": "standard",
+      "icon": "planned",
       "longitude": -111.983,
       "latitude": 41.077,
       "etr": "Before 03:00 PM on 12/28",
       "outCount": 1,
       "custOut": 49,
-      "cause": "Investigating",
+      "cause": "Planned Maintenance",
       "crewStatus": "Crews Arrived",
       "reported": "08:43 AM on 12/28",
       "zip": "84041"
+    },
+    {
+      "icon": "planned",
+      "longitude": -111.906,
+      "latitude": 41.092,
+      "etr": "Assessing",
+      "outCount": 1,
+      "custOut": 7,
+      "cause": "Planned Maintenance",
+      "crewStatus": "Crews Arrived",
+      "reported": "08:55 AM on 12/28",
+      "zip": "84040"
     },
     {
       "icon": "standard",
@@ -101,11 +125,18 @@
   ],
   "zips": [
     {
+      "zipCode": "84040",
+      "outCountPlan": 1,
+      "outCountUnplan": 0,
+      "custOutPlan": 7,
+      "custOutUnplan": 0
+    },
+    {
       "zipCode": "84041",
-      "outCountPlan": 0,
-      "outCountUnplan": 1,
-      "custOutPlan": 0,
-      "custOutUnplan": 49
+      "outCountPlan": 1,
+      "outCountUnplan": 0,
+      "custOutPlan": 49,
+      "custOutUnplan": 0
     },
     {
       "zipCode": "84050",
@@ -143,6 +174,13 @@
       "custOutUnplan": 1
     },
     {
+      "zipCode": "84120",
+      "outCountPlan": 0,
+      "outCountUnplan": 1,
+      "custOutPlan": 0,
+      "custOutUnplan": 1
+    },
+    {
       "zipCode": "84310",
       "outCountPlan": 0,
       "outCountUnplan": 1,
@@ -160,10 +198,10 @@
   "counties": [
     {
       "countyName": "Davis",
-      "outCountPlan": 0,
-      "outCountUnplan": 1,
-      "custOutPlan": 0,
-      "custOutUnplan": 49
+      "outCountPlan": 2,
+      "outCountUnplan": 0,
+      "custOutPlan": 56,
+      "custOutUnplan": 0
     },
     {
       "countyName": "Morgan",
@@ -175,9 +213,9 @@
     {
       "countyName": "Salt Lake",
       "outCountPlan": 0,
-      "outCountUnplan": 4,
+      "outCountUnplan": 5,
       "custOutPlan": 0,
-      "custOutUnplan": 4
+      "custOutUnplan": 5
     },
     {
       "countyName": "Washington",
