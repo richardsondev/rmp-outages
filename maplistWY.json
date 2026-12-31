@@ -1,18 +1,18 @@
 {
   "count": 2,
-  "totalState": 7,
+  "totalState": 9,
   "outages": [
     {
-      "icon": "standard",
-      "longitude": -106.397,
-      "latitude": 42.844,
-      "etr": "Before 10:30 AM on 12/31",
+      "icon": "planned",
+      "longitude": -108.79,
+      "latitude": 42.85,
+      "etr": "Assessing",
       "outCount": 1,
-      "custOut": 1,
-      "cause": "Emergency Repair",
-      "crewStatus": "Crews Arrived",
-      "reported": "08:38 AM on 12/31",
-      "zip": "82604"
+      "custOut": 3,
+      "cause": "Planned Maintenance",
+      "crewStatus": "Crews Notified",
+      "reported": "09:52 AM on 12/31",
+      "zip": "82520"
     },
     {
       "icon": "standard",
@@ -29,27 +29,34 @@
   ],
   "zips": [
     {
+      "zipCode": "82520",
+      "outCountPlan": 1,
+      "outCountUnplan": 0,
+      "custOutPlan": 3,
+      "custOutUnplan": 0
+    },
+    {
       "zipCode": "82601",
       "outCountPlan": 0,
       "outCountUnplan": 1,
       "custOutPlan": 0,
       "custOutUnplan": 6
-    },
-    {
-      "zipCode": "82604",
-      "outCountPlan": 0,
-      "outCountUnplan": 1,
-      "custOutPlan": 0,
-      "custOutUnplan": 1
     }
   ],
   "counties": [
     {
+      "countyName": "Fremont",
+      "outCountPlan": 1,
+      "outCountUnplan": 0,
+      "custOutPlan": 3,
+      "custOutUnplan": 0
+    },
+    {
       "countyName": "Natrona",
       "outCountPlan": 0,
-      "outCountUnplan": 2,
+      "outCountUnplan": 1,
       "custOutPlan": 0,
-      "custOutUnplan": 7
+      "custOutUnplan": 6
     }
   ]
 }
