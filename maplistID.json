@@ -1,18 +1,18 @@
 {
-  "count": 6,
-  "totalState": 114,
+  "count": 5,
+  "totalState": 123,
   "outages": [
     {
-      "icon": "standard",
-      "longitude": -112.101,
-      "latitude": 43.511,
-      "etr": "Before 09:00 AM on 12/31",
+      "icon": "planned",
+      "longitude": -111.881,
+      "latitude": 42.093,
+      "etr": "Before 01:00 PM on 12/31",
       "outCount": 1,
-      "custOut": 1,
-      "cause": "Investigating",
-      "crewStatus": "Crews Arrived",
-      "reported": "07:47 AM on 12/31",
-      "zip": "83402"
+      "custOut": 11,
+      "cause": "Planned Maintenance",
+      "crewStatus": "Crews Notified",
+      "reported": "08:54 AM on 12/31",
+      "zip": "83263"
     },
     {
       "icon": "standard",
@@ -49,21 +49,16 @@
       "crewStatus": "Crews Arrived",
       "reported": "02:58 AM on 12/31",
       "zip": "83436"
-    },
-    {
-      "icon": "standard",
-      "longitude": -111.999,
-      "latitude": 43.983,
-      "etr": "Before 11:30 AM on 12/31",
-      "outCount": 1,
-      "custOut": 1,
-      "cause": "Investigating",
-      "crewStatus": "Crews Notified",
-      "reported": "08:40 AM on 12/31",
-      "zip": "83445"
     }
   ],
   "zips": [
+    {
+      "zipCode": "83263",
+      "outCountPlan": 1,
+      "outCountUnplan": 0,
+      "custOutPlan": 11,
+      "custOutUnplan": 0
+    },
     {
       "zipCode": "83401",
       "outCountPlan": 0,
@@ -72,41 +67,27 @@
       "custOutUnplan": 85
     },
     {
-      "zipCode": "83402",
-      "outCountPlan": 0,
-      "outCountUnplan": 1,
-      "custOutPlan": 0,
-      "custOutUnplan": 1
-    },
-    {
       "zipCode": "83436",
       "outCountPlan": 0,
       "outCountUnplan": 2,
       "custOutPlan": 0,
       "custOutUnplan": 27
-    },
-    {
-      "zipCode": "83445",
-      "outCountPlan": 0,
-      "outCountUnplan": 1,
-      "custOutPlan": 0,
-      "custOutUnplan": 1
     }
   ],
   "counties": [
     {
       "countyName": "Bonneville",
       "outCountPlan": 0,
-      "outCountUnplan": 3,
+      "outCountUnplan": 2,
       "custOutPlan": 0,
-      "custOutUnplan": 86
+      "custOutUnplan": 85
     },
     {
-      "countyName": "Fremont",
-      "outCountPlan": 0,
-      "outCountUnplan": 1,
-      "custOutPlan": 0,
-      "custOutUnplan": 1
+      "countyName": "Franklin",
+      "outCountPlan": 1,
+      "outCountUnplan": 0,
+      "custOutPlan": 11,
+      "custOutUnplan": 0
     },
     {
       "countyName": "Teton",
