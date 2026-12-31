@@ -1,6 +1,6 @@
 {
-  "count": 21,
-  "totalState": 117,
+  "count": 22,
+  "totalState": 116,
   "outages": [
     {
       "icon": "standard",
@@ -10,7 +10,7 @@
       "outCount": 1,
       "custOut": 29,
       "cause": "Vehicle Accident",
-      "crewStatus": "Crews Arrived",
+      "crewStatus": "Crews Notified",
       "reported": "09:09 AM on 12/31",
       "zip": "84720"
     },
@@ -25,18 +25,6 @@
       "crewStatus": "Crews Notified",
       "reported": "08:39 AM on 12/31",
       "zip": "84720"
-    },
-    {
-      "icon": "standard",
-      "longitude": -111.156,
-      "latitude": 39.733,
-      "etr": "Before 01:30 PM on 12/31",
-      "outCount": 1,
-      "custOut": 3,
-      "cause": "Investigating",
-      "crewStatus": "Crews Notified",
-      "reported": "10:41 AM on 12/31",
-      "zip": "84526"
     },
     {
       "icon": "standard",
@@ -73,6 +61,18 @@
       "crewStatus": "Crews Notified",
       "reported": "08:54 PM on 12/30",
       "zip": "84121"
+    },
+    {
+      "icon": "standard",
+      "longitude": -111.881,
+      "latitude": 40.614,
+      "etr": "Before 02:30 PM on 12/31",
+      "outCount": 1,
+      "custOut": 1,
+      "cause": "Investigating",
+      "crewStatus": "Crews Notified",
+      "reported": "11:25 AM on 12/31",
+      "zip": "84047"
     },
     {
       "icon": "standard",
@@ -114,9 +114,9 @@
       "icon": "standard",
       "longitude": -111.901,
       "latitude": 40.701,
-      "etr": "Before 12:30 PM on 12/31",
-      "outCount": 1,
-      "custOut": 1,
+      "etr": "Before 02:30 PM on 12/31",
+      "outCount": 2,
+      "custOut": 2,
       "cause": "Investigating",
       "crewStatus": "Crews Notified",
       "reported": "09:23 AM on 12/31",
@@ -138,11 +138,11 @@
       "icon": "standard",
       "longitude": -111.882,
       "latitude": 40.745,
-      "etr": "Before 01:30 PM on 12/31",
+      "etr": "Before 12:00 PM on 12/31",
       "outCount": 1,
       "custOut": 5,
-      "cause": "Investigating",
-      "crewStatus": "Crews Arrived",
+      "cause": "Wildlife",
+      "crewStatus": "Crews Notified",
       "reported": "09:25 AM on 12/31",
       "zip": "84111"
     },
@@ -162,11 +162,11 @@
       "icon": "standard",
       "longitude": -111.94,
       "latitude": 40.759,
-      "etr": "Before 12:30 PM on 12/31",
+      "etr": "Before 12:00 PM on 12/31",
       "outCount": 1,
       "custOut": 1,
-      "cause": "Investigating",
-      "crewStatus": "Crews Notified",
+      "cause": "Emergency Repair",
+      "crewStatus": "Crews Arrived",
       "reported": "09:22 AM on 12/31",
       "zip": "84104"
     },
@@ -178,7 +178,7 @@
       "outCount": 1,
       "custOut": 1,
       "cause": "Investigating",
-      "crewStatus": "Crews Notified",
+      "crewStatus": "Crews Arrived",
       "reported": "10:15 AM on 12/31",
       "zip": "84111"
     },
@@ -271,6 +271,13 @@
       "custOutUnplan": 49
     },
     {
+      "zipCode": "84047",
+      "outCountPlan": 0,
+      "outCountUnplan": 1,
+      "custOutPlan": 0,
+      "custOutUnplan": 1
+    },
+    {
       "zipCode": "84050",
       "outCountPlan": 0,
       "outCountUnplan": 1,
@@ -336,9 +343,9 @@
     {
       "zipCode": "84115",
       "outCountPlan": 0,
-      "outCountUnplan": 1,
+      "outCountUnplan": 2,
       "custOutPlan": 0,
-      "custOutUnplan": 1
+      "custOutUnplan": 2
     },
     {
       "zipCode": "84121",
@@ -369,13 +376,6 @@
       "custOutUnplan": 1
     },
     {
-      "zipCode": "84526",
-      "outCountPlan": 0,
-      "outCountUnplan": 1,
-      "custOutPlan": 0,
-      "custOutUnplan": 3
-    },
-    {
       "zipCode": "84720",
       "outCountPlan": 0,
       "outCountUnplan": 2,
@@ -384,13 +384,6 @@
     }
   ],
   "counties": [
-    {
-      "countyName": "Carbon",
-      "outCountPlan": 0,
-      "outCountUnplan": 1,
-      "custOutPlan": 0,
-      "custOutUnplan": 3
-    },
     {
       "countyName": "Davis",
       "outCountPlan": 1,
@@ -415,9 +408,9 @@
     {
       "countyName": "Salt Lake",
       "outCountPlan": 0,
-      "outCountUnplan": 12,
+      "outCountUnplan": 14,
       "custOutPlan": 0,
-      "custOutUnplan": 16
+      "custOutUnplan": 18
     },
     {
       "countyName": "Summit",
